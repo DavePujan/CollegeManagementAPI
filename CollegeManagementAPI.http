@@ -1,0 +1,28 @@
+@CollegeManagementAPI_HostAddress = http://localhost:5293
+
+### Get all departments
+GET {{CollegeManagementAPI_HostAddress}}/api/departments
+Accept: application/json
+
+### Create a department
+POST {{CollegeManagementAPI_HostAddress}}/api/departments
+Content-Type: application/json
+
+{
+  "departmentName": "Computer Science"
+}
+
+### Get all students
+GET {{CollegeManagementAPI_HostAddress}}/api/students
+Accept: application/json
+
+### Create a student
+POST {{CollegeManagementAPI_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  "name": "Alice Johnson",
+  "email": "alice@example.com",
+  "phone": "555-0101",
+  "departmentId": 1
+}
